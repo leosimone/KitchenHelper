@@ -1,3 +1,7 @@
+# Why
+
+This is a project inspired by Alura classes, with the focus to learn strutures using Vue framework
+
 # KitchenHelper
 
 This template should help get you started developing with Vue 3 in Vite.
